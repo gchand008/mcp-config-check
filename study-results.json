@@ -1,0 +1,145 @@
+{
+  "sha256": "05a8ad6e96ac4185558ca5b00c370bf5e041b1c51c7ddb1cdd5bb26138660be0",
+  "jsonOnly": {
+    "detected": 3,
+    "missed": 6,
+    "falseAlarms": 1,
+    "accepted": 4
+  },
+  "clientAware": {
+    "detected": 9,
+    "missed": 0,
+    "falseAlarms": 0,
+    "accepted": 5
+  },
+  "outcomes": [
+    {
+      "id": "editor-stdio",
+      "expected": [],
+      "jsonOnly": [],
+      "clientAware": []
+    },
+    {
+      "id": "editor-http",
+      "expected": [],
+      "jsonOnly": [],
+      "clientAware": []
+    },
+    {
+      "id": "editor-pipe",
+      "expected": [],
+      "jsonOnly": [],
+      "clientAware": []
+    },
+    {
+      "id": "editor-jsonc",
+      "expected": [],
+      "jsonOnly": [
+        "syntax"
+      ],
+      "clientAware": []
+    },
+    {
+      "id": "desktop-stdio",
+      "expected": [],
+      "jsonOnly": [],
+      "clientAware": []
+    },
+    {
+      "id": "swap-editor",
+      "expected": [
+        "server-map"
+      ],
+      "jsonOnly": [],
+      "clientAware": [
+        "server-map"
+      ]
+    },
+    {
+      "id": "swap-desktop",
+      "expected": [
+        "server-map"
+      ],
+      "jsonOnly": [],
+      "clientAware": [
+        "server-map"
+      ]
+    },
+    {
+      "id": "no-command",
+      "expected": [
+        "command"
+      ],
+      "jsonOnly": [],
+      "clientAware": [
+        "command"
+      ]
+    },
+    {
+      "id": "no-type",
+      "expected": [
+        "type"
+      ],
+      "jsonOnly": [],
+      "clientAware": [
+        "type"
+      ]
+    },
+    {
+      "id": "wrong-args",
+      "expected": [
+        "args"
+      ],
+      "jsonOnly": [],
+      "clientAware": [
+        "args"
+      ]
+    },
+    {
+      "id": "wrong-url",
+      "expected": [
+        "url"
+      ],
+      "jsonOnly": [],
+      "clientAware": [
+        "url"
+      ]
+    },
+    {
+      "id": "broken-json",
+      "expected": [
+        "syntax"
+      ],
+      "jsonOnly": [
+        "syntax"
+      ],
+      "clientAware": [
+        "syntax"
+      ]
+    },
+    {
+      "id": "desktop-comment",
+      "expected": [
+        "syntax"
+      ],
+      "jsonOnly": [
+        "syntax"
+      ],
+      "clientAware": [
+        "syntax"
+      ]
+    },
+    {
+      "id": "empty-comma",
+      "expected": [
+        "syntax"
+      ],
+      "jsonOnly": [
+        "syntax"
+      ],
+      "clientAware": [
+        "syntax"
+      ]
+    }
+  ]
+}

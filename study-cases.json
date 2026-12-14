@@ -1,0 +1,104 @@
+[
+  {
+    "id": "editor-stdio",
+    "profile": "vscode",
+    "input": "{\"servers\":{\"demo\":{\"type\":\"stdio\",\"command\":\"node\",\"args\":[\"server.js\"],\"env\":{\"PORT\":3000,\"UNSET\":null}}}}",
+    "expected": []
+  },
+  {
+    "id": "editor-http",
+    "profile": "vscode",
+    "input": "{\"servers\":{\"demo\":{\"type\":\"http\",\"url\":\"https://example.com/mcp\"}}}",
+    "expected": []
+  },
+  {
+    "id": "editor-pipe",
+    "profile": "vscode",
+    "input": "{\"servers\":{\"demo\":{\"type\":\"http\",\"url\":\"pipe:///pipe/demo\"}}}",
+    "expected": []
+  },
+  {
+    "id": "editor-jsonc",
+    "profile": "vscode",
+    "input": "{// comment\n\"servers\":{\"demo\":{\"type\":\"http\",\"url\":\"https://example.com/mcp\",},},}",
+    "expected": []
+  },
+  {
+    "id": "desktop-stdio",
+    "profile": "desktop",
+    "input": "{\"mcpServers\":{\"demo\":{\"command\":\"node\",\"args\":[\"server.js\"]}}}",
+    "expected": []
+  },
+  {
+    "id": "swap-editor",
+    "profile": "vscode",
+    "input": "{\"mcpServers\":{\"demo\":{\"command\":\"node\"}}}",
+    "expected": [
+      "server-map"
+    ]
+  },
+  {
+    "id": "swap-desktop",
+    "profile": "desktop",
+    "input": "{\"servers\":{\"demo\":{\"type\":\"stdio\",\"command\":\"node\"}}}",
+    "expected": [
+      "server-map"
+    ]
+  },
+  {
+    "id": "no-command",
+    "profile": "desktop",
+    "input": "{\"mcpServers\":{\"demo\":{\"args\":[\"server.js\"]}}}",
+    "expected": [
+      "command"
+    ]
+  },
+  {
+    "id": "no-type",
+    "profile": "vscode",
+    "input": "{\"servers\":{\"demo\":{\"command\":\"node\"}}}",
+    "expected": [
+      "type"
+    ]
+  },
+  {
+    "id": "wrong-args",
+    "profile": "vscode",
+    "input": "{\"servers\":{\"demo\":{\"type\":\"stdio\",\"command\":\"node\",\"args\":\"server.js\"}}}",
+    "expected": [
+      "args"
+    ]
+  },
+  {
+    "id": "wrong-url",
+    "profile": "vscode",
+    "input": "{\"servers\":{\"demo\":{\"type\":\"http\",\"url\":\"relative/path\"}}}",
+    "expected": [
+      "url"
+    ]
+  },
+  {
+    "id": "broken-json",
+    "profile": "desktop",
+    "input": "{\"mcpServers\":}",
+    "expected": [
+      "syntax"
+    ]
+  },
+  {
+    "id": "desktop-comment",
+    "profile": "desktop",
+    "input": "{// comment\n\"mcpServers\":{}}",
+    "expected": [
+      "syntax"
+    ]
+  },
+  {
+    "id": "empty-comma",
+    "profile": "vscode",
+    "input": "{\"servers\":{,}}",
+    "expected": [
+      "syntax"
+    ]
+  }
+]

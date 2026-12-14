@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>MCP Config Check</title>
+<link rel="stylesheet" href="./style.css">
+<main>
+<h1>MCP Config Check</h1>
+<p>Find configuration mistakes before starting an MCP server. The check runs in this tab. It does not launch servers or send configuration contents.</p>
+<label for="profile">Configuration format</label>
+<select id="profile"><option value="native">VS Code native Copilot</option><option value="vscode">VS Code editor-managed / legacy</option><option value="desktop">Claude Desktop local servers</option></select>
+<label for="config">Configuration text</label>
+<textarea id="config" rows="12" maxlength="250000" spellcheck="false" autocomplete="off"></textarea>
+<div><button id="check">Check configuration</button> <button id="example">Load example</button></div>
+<section aria-label="Diagnostics" aria-live="polite" id="results"></section>
+</main>
+<script type="module" src="./ui.mjs"></script>
+</html>

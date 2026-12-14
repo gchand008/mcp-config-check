@@ -1,0 +1,197 @@
+﻿{
+  "sha256": "793dcc10da0fbd9e70233950b8dcc08a4f50e174433b73573667b62e112d8253",
+  "jsonOnly": {
+    "detected": 3,
+    "missed": 10,
+    "falseAlarms": 1,
+    "accepted": 6
+  },
+  "clientAware": {
+    "detected": 13,
+    "missed": 0,
+    "falseAlarms": 0,
+    "accepted": 7
+  },
+  "outcomes": [
+    {
+      "id": "editor-stdio",
+      "expected": [],
+      "jsonOnly": [],
+      "clientAware": []
+    },
+    {
+      "id": "editor-http",
+      "expected": [],
+      "jsonOnly": [],
+      "clientAware": []
+    },
+    {
+      "id": "editor-pipe",
+      "expected": [],
+      "jsonOnly": [],
+      "clientAware": []
+    },
+    {
+      "id": "editor-jsonc",
+      "expected": [],
+      "jsonOnly": [
+        "syntax"
+      ],
+      "clientAware": []
+    },
+    {
+      "id": "desktop-stdio",
+      "expected": [],
+      "jsonOnly": [],
+      "clientAware": []
+    },
+    {
+      "id": "swap-editor",
+      "expected": [
+        "server-map"
+      ],
+      "jsonOnly": [],
+      "clientAware": [
+        "server-map"
+      ]
+    },
+    {
+      "id": "swap-desktop",
+      "expected": [
+        "server-map"
+      ],
+      "jsonOnly": [],
+      "clientAware": [
+        "server-map"
+      ]
+    },
+    {
+      "id": "no-command",
+      "expected": [
+        "command"
+      ],
+      "jsonOnly": [],
+      "clientAware": [
+        "command"
+      ]
+    },
+    {
+      "id": "no-type",
+      "expected": [
+        "type"
+      ],
+      "jsonOnly": [],
+      "clientAware": [
+        "type"
+      ]
+    },
+    {
+      "id": "wrong-args",
+      "expected": [
+        "args"
+      ],
+      "jsonOnly": [],
+      "clientAware": [
+        "args"
+      ]
+    },
+    {
+      "id": "wrong-url",
+      "expected": [
+        "url"
+      ],
+      "jsonOnly": [],
+      "clientAware": [
+        "url"
+      ]
+    },
+    {
+      "id": "broken-json",
+      "expected": [
+        "syntax"
+      ],
+      "jsonOnly": [
+        "syntax"
+      ],
+      "clientAware": [
+        "syntax"
+      ]
+    },
+    {
+      "id": "desktop-comment",
+      "expected": [
+        "syntax"
+      ],
+      "jsonOnly": [
+        "syntax"
+      ],
+      "clientAware": [
+        "syntax"
+      ]
+    },
+    {
+      "id": "empty-comma",
+      "expected": [
+        "syntax"
+      ],
+      "jsonOnly": [
+        "syntax"
+      ],
+      "clientAware": [
+        "syntax"
+      ]
+    },
+    {
+      "id": "native-local",
+      "expected": [],
+      "jsonOnly": [],
+      "clientAware": []
+    },
+    {
+      "id": "native-http",
+      "expected": [],
+      "jsonOnly": [],
+      "clientAware": []
+    },
+    {
+      "id": "native-wrong-map",
+      "expected": [
+        "server-map"
+      ],
+      "jsonOnly": [],
+      "clientAware": [
+        "server-map"
+      ]
+    },
+    {
+      "id": "native-duplicate",
+      "expected": [
+        "duplicate"
+      ],
+      "jsonOnly": [],
+      "clientAware": [
+        "duplicate"
+      ]
+    },
+    {
+      "id": "native-missing-command",
+      "expected": [
+        "command"
+      ],
+      "jsonOnly": [],
+      "clientAware": [
+        "command"
+      ]
+    },
+    {
+      "id": "native-env-number",
+      "expected": [
+        "env"
+      ],
+      "jsonOnly": [],
+      "clientAware": [
+        "env"
+      ]
+    }
+  ]
+}

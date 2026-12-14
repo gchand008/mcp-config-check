@@ -1,0 +1,9 @@
+body { margin: 0; color: #192631; background: #f3f7fa; font: 1rem/1.6 system-ui, sans-serif; }
+main { max-width: 48rem; margin: 3rem auto; padding: 0 1rem; }
+h1 { line-height: 1.2; }
+label { display: block; font-weight: 650; margin-top: 1rem; }
+textarea { display: block; width: 100%; box-sizing: border-box; margin-bottom: 1rem; font-family: ui-monospace, monospace; resize: vertical; }
+button, select, textarea { color: inherit; background: white; border: 1px solid #667886; border-radius: .35rem; padding: .55rem; font-size: 1rem; }
+button { cursor: pointer; margin-bottom: .35rem; }
+#check { color: white; background: #18496c; }
+:focus-visible { outline: 3px solid #0074a6; outline-offset: 3px; }
